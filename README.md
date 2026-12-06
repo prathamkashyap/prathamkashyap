@@ -227,7 +227,7 @@ I keep contest solutions, reusable C++ templates, and revision notes in my [comp
 </td></tr></tbody>
 <tbody><tr><td width="900">
 
-<p align="center"><img src="assets/profile/footer-coast.png" width="100%" alt="Inked anime coastal cliffs and crashing turquoise waves at dusk" /></p>
+<p align="center"><picture><img src="assets/profile/footer-wave.svg" width="100%" alt="Animated layered ocean wave" /></picture></p>
 
 </td></tr></tbody>
 </table>

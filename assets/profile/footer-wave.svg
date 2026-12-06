@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 84" preserveAspectRatio="none" role="img" aria-label="Animated layered ocean wave footer">
+  <defs>
+    <linearGradient id="waveGradBack" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#64748b" stop-opacity="0.58"/>
+      <stop offset="35%" stop-color="#2c6e91" stop-opacity="0.62"/>
+      <stop offset="70%" stop-color="#0ea5e9" stop-opacity="0.68"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="waveGradMid" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#475569" stop-opacity="0.72"/>
+      <stop offset="40%" stop-color="#1d6a96" stop-opacity="0.78"/>
+      <stop offset="75%" stop-color="#0284c7" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="waveGradFront" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#334155" stop-opacity="0.84"/>
+      <stop offset="38%" stop-color="#155e75" stop-opacity="0.88"/>
+      <stop offset="75%" stop-color="#0891b2" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0.92"/>
+    </linearGradient>
+    <clipPath id="footerClip">
+      <rect x="0" y="0" width="900" height="84"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#footerClip)">
+    <!-- Back translucent swell -->
+    <g>
+      <path d="M0 44 C150 24, 300 60, 450 44 C600 28, 750 24, 900 44 C1050 24, 1200 60, 1350 44 C1500 28, 1650 24, 1800 44 L1800 84 L0 84 Z" fill="url(#waveGradBack)"/>
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-900 0" dur="18s" repeatCount="indefinite"/>
+    </g>
+
+    <!-- Mid translucent swell -->
+    <g>
+      <path d="M0 50 C180 68, 320 30, 450 48 C580 66, 740 32, 900 50 C1080 68, 1220 30, 1350 48 C1480 66, 1640 32, 1800 50 L1800 84 L0 84 Z" fill="url(#waveGradMid)"/>
+      <animateTransform attributeName="transform" type="translate" from="-900 0" to="0 0" dur="13s" repeatCount="indefinite"/>
+    </g>
+
+    <!-- Front crisp swell -->
+    <g>
+      <path d="M0 58 C140 42, 310 72, 450 56 C590 40, 760 66, 900 58 C1040 42, 1210 72, 1350 56 C1490 40, 1660 66, 1800 58 L1800 84 L0 84 Z" fill="url(#waveGradFront)"/>
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-900 0" dur="10s" repeatCount="indefinite"/>
+    </g>
+  </g>
+</svg>
