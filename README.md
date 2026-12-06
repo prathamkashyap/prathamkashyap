@@ -227,19 +227,7 @@ I keep contest solutions, reusable C++ templates, and revision notes in my [comp
 </td></tr></tbody>
 <tbody><tr><td width="900">
 
-<p align="center">
-  <a href="https://prathamkashyap.vercel.app/#github">
-    <img src="https://prathamkashyap.vercel.app/api/streak" width="100%" alt="Pratham Kashyap GitHub contribution and streak strip" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://prathamkashyap.vercel.app">Portfolio</a> ·
-  <a href="https://linkedin.com/in/prathamkashyap5">LinkedIn</a> ·
-  <a href="mailto:pkmail2005@gmail.com">Email</a>
-</p>
-
-<p align="center"><img src="assets/profile/surf-wave.webp" width="100%" alt="A curling cobalt and cyan ocean wave" /></p>
+<p align="center"><img src="assets/profile/footer-coast.png" width="100%" alt="Inked anime coastal cliffs and crashing turquoise waves at dusk" /></p>
 
 </td></tr></tbody>
 </table>
