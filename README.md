@@ -42,7 +42,7 @@ I build backend services and AI tools. I’m especially interested in what happe
 
 <h3 align="center">My tech stack</h3>
 
-<p align="center"><picture><img src="assets/profile/stack/python.svg" height="34" alt="Python" /></picture> <picture><img src="assets/profile/stack/fastapi.svg" height="34" alt="FastAPI" /></picture> <picture><img src="assets/profile/stack/java.svg" height="34" alt="Java" /></picture> <picture><img src="assets/profile/stack/spring-boot.svg" height="34" alt="Spring Boot" /></picture> <picture><img src="assets/profile/stack/react.svg" height="34" alt="React" /></picture> <picture><img src="assets/profile/stack/nodejs.svg" height="34" alt="Node.js" /></picture></p>
+<p align="center"><picture><img src="assets/profile/stack/python.svg" height="34" alt="Python" /></picture> <picture><img src="assets/profile/stack/fastapi.svg" height="34" alt="FastAPI" /></picture> <picture><img src="assets/profile/stack/java.svg" height="34" alt="Java" /></picture> <picture><img src="assets/profile/stack/spring-boot.svg" height="34" alt="Spring Boot" /></picture> <picture><img src="assets/profile/stack/react.svg" height="34" alt="React" /></picture> <picture><img src="assets/profile/stack/typescript.svg" height="34" alt="TypeScript" /></picture> <picture><img src="assets/profile/stack/nodejs.svg" height="34" alt="Node.js" /></picture> <picture><img src="assets/profile/stack/mysql.svg" height="34" alt="MySQL" /></picture> <picture><img src="assets/profile/stack/mongodb.svg" height="34" alt="MongoDB" /></picture> <picture><img src="assets/profile/stack/docker.svg" height="34" alt="Docker" /></picture></p>
 
 </td></tr></tbody>
 <tbody><tr><td width="900">
@@ -117,30 +117,40 @@ A local-first dataset recommender that checks metadata against evidence, filters
 
 <div>
   <picture>
-    <source media="(max-width: 351px)" srcset="assets/profile/frames/tidepool.svg" width="11" height="408" />
-    <source media="(min-width: 352px) and (max-width: 383px)" srcset="assets/profile/frames/tidepool.svg" width="11" height="336" />
-    <source media="(min-width: 384px) and (max-width: 415px)" srcset="assets/profile/frames/tidepool.svg" width="11" height="312" />
-    <source media="(min-width: 416px) and (max-width: 575px), (min-width: 768px) and (max-width: 831px)" srcset="assets/profile/frames/tidepool.svg" width="11" height="288" />
-    <source media="(min-width: 576px) and (max-width: 767px)" srcset="assets/profile/frames/tidepool.svg" width="11" height="240" />
-    <source media="(min-width: 832px) and (max-width: 959px)" srcset="assets/profile/frames/tidepool.svg" width="11" height="264" />
-    <source media="(max-width: 1279px)" srcset="assets/profile/frames/tidepool.svg" width="11" height="216" />
-    <img align="left" src="assets/profile/frames/tidepool.svg" width="20" height="216" alt="" />
+    <source media="(max-width: 351px)" srcset="assets/profile/frames/tidepool.svg" width="11" height="696" />
+    <source media="(min-width: 352px) and (max-width: 383px)" srcset="assets/profile/frames/tidepool.svg" width="11" height="576" />
+    <source media="(min-width: 384px) and (max-width: 415px)" srcset="assets/profile/frames/tidepool.svg" width="11" height="528" />
+    <source media="(min-width: 416px) and (max-width: 575px), (min-width: 768px) and (max-width: 831px)" srcset="assets/profile/frames/tidepool.svg" width="11" height="480" />
+    <source media="(min-width: 576px) and (max-width: 767px)" srcset="assets/profile/frames/tidepool.svg" width="11" height="408" />
+    <source media="(min-width: 832px) and (max-width: 959px)" srcset="assets/profile/frames/tidepool.svg" width="11" height="432" />
+    <source media="(max-width: 1279px)" srcset="assets/profile/frames/tidepool.svg" width="11" height="384" />
+    <img align="left" src="assets/profile/frames/tidepool.svg" width="20" height="384" alt="" />
   </picture>
   <picture>
-    <source media="(max-width: 351px)" srcset="assets/profile/frames/tidepool.svg#mirror" width="11" height="408" />
-    <source media="(min-width: 352px) and (max-width: 383px)" srcset="assets/profile/frames/tidepool.svg#mirror" width="11" height="336" />
-    <source media="(min-width: 384px) and (max-width: 415px)" srcset="assets/profile/frames/tidepool.svg#mirror" width="11" height="312" />
-    <source media="(min-width: 416px) and (max-width: 575px), (min-width: 768px) and (max-width: 831px)" srcset="assets/profile/frames/tidepool.svg#mirror" width="11" height="288" />
-    <source media="(min-width: 576px) and (max-width: 767px)" srcset="assets/profile/frames/tidepool.svg#mirror" width="11" height="240" />
-    <source media="(min-width: 832px) and (max-width: 959px)" srcset="assets/profile/frames/tidepool.svg#mirror" width="11" height="264" />
-    <source media="(max-width: 1279px)" srcset="assets/profile/frames/tidepool.svg#mirror" width="11" height="216" />
-    <img align="right" src="assets/profile/frames/tidepool.svg#mirror" width="20" height="216" alt="" />
+    <source media="(max-width: 351px)" srcset="assets/profile/frames/tidepool.svg#mirror" width="11" height="696" />
+    <source media="(min-width: 352px) and (max-width: 383px)" srcset="assets/profile/frames/tidepool.svg#mirror" width="11" height="576" />
+    <source media="(min-width: 384px) and (max-width: 415px)" srcset="assets/profile/frames/tidepool.svg#mirror" width="11" height="528" />
+    <source media="(min-width: 416px) and (max-width: 575px), (min-width: 768px) and (max-width: 831px)" srcset="assets/profile/frames/tidepool.svg#mirror" width="11" height="480" />
+    <source media="(min-width: 576px) and (max-width: 767px)" srcset="assets/profile/frames/tidepool.svg#mirror" width="11" height="408" />
+    <source media="(min-width: 832px) and (max-width: 959px)" srcset="assets/profile/frames/tidepool.svg#mirror" width="11" height="432" />
+    <source media="(max-width: 1279px)" srcset="assets/profile/frames/tidepool.svg#mirror" width="11" height="384" />
+    <img align="right" src="assets/profile/frames/tidepool.svg#mirror" width="20" height="384" alt="" />
   </picture>
 </div>
 
 ## Certifications
 
 **Agentic AI** · Oracle Certified Foundations Associate, 2026
+
+**AWS Solutions Architect (FSP)** · FutureSkills Prime / NASSCOM · Gold (100%)
+
+**AWS Machine Learning (FSP)** · FutureSkills Prime / NASSCOM · Gold (98%)
+
+**AWS AI Practitioner (FSP)** · FutureSkills Prime / NASSCOM · Gold (100%)
+
+**AWS Data Analytics (FSP)** · FutureSkills Prime / NASSCOM · Gold (100%)
+
+**Exploratory Data Analysis** · FutureSkills Prime / NASSCOM · Sep 2026
 
 **Introduction to IoT** · NPTEL · Elite + Gold, top 5%
 
@@ -213,6 +223,23 @@ A local-first dataset recommender that checks metadata against evidence, filters
 I keep contest solutions, reusable C++ templates, and revision notes in my [competitive programming repository](https://github.com/prathamkashyap/competitive-programming). CI checks that the C++ solutions compile.
 
 **TCS CodeVita Season 13** · Global rank 3,633
+
+</td></tr></tbody>
+<tbody><tr><td width="900">
+
+<p align="center">
+  <a href="https://prathamkashyap.vercel.app/#github">
+    <img src="https://prathamkashyap.vercel.app/api/streak" width="100%" alt="Pratham Kashyap GitHub contribution and streak strip" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://prathamkashyap.vercel.app">Portfolio</a> ·
+  <a href="https://linkedin.com/in/prathamkashyap5">LinkedIn</a> ·
+  <a href="mailto:pkmail2005@gmail.com">Email</a>
+</p>
+
+<p align="center"><img src="assets/profile/surf-wave.webp" width="100%" alt="A curling cobalt and cyan ocean wave" /></p>
 
 </td></tr></tbody>
 </table>
