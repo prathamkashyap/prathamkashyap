@@ -192,7 +192,7 @@ A local-first dataset recommender that checks metadata against evidence, filters
 
 - **[Civic Lens](https://github.com/prathamkashyap/civic-lens)** maps civic reports and uses spatial features and XGBoost to help prioritize them. [Civic Lens demo](https://civic-lens-platform.vercel.app)
 - **[Voice Command Shopping Assistant](https://github.com/prathamkashyap/voice-command-shopping-assistant)** takes shopping-list edits by voice or text. It keeps a local list and supports Firestore sync. [Shopping app](https://voice-shopping-assistant-app.web.app)
-- **[Smart Retail & Customer Intelligence](https://github.com/prathamkashyap/AI-Smart-Retail-Customer-Intelligence-Platform)** brings product classification, review sentiment, and a support chatbot behind a FastAPI gateway. [Dashboard](https://ai-smart-retail-customer-intelligence.vercel.app/)
+- **[Smart Retail & Customer Intelligence](https://github.com/prathamkashyap/AI-Smart-Retail-Customer-Intelligence-Platform)** brings product classification, review sentiment, and a store FAQ chatbot behind a FastAPI backend. [Dashboard](https://smart-retail-v2-ui.vercel.app)
 
 </td></tr></tbody>
 <tbody><tr><td width="900">
